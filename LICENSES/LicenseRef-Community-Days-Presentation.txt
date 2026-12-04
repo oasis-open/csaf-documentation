@@ -1,0 +1,7 @@
+Presenters at the https://www.csaf.io/community-days/
+have given their permission to publish their presentation slides
+under the indicated Traffic Light Protocol label.
+
+More copyright and licensing statements maybe in the file itself,
+otherwise the default for copyright protected works is to be assumed
+with the presenter as copyright holder.
