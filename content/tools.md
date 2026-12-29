@@ -193,3 +193,9 @@ Publish CSAF Documents from repositories to GitHub Pages.
 A command-line interface for rendering CSAF documents (2.0 and 2.1) to HTML.
 {{% license Apache-2.0 %}}
 {{% /card %}}
+
+{{% card %}}
+### [OdinShield](https://github.com/odinshield/odinshield)
+A self-hosted web application for vulnerability management in small and mid-sized organisations. It imports CSAF advisories and matches them against the recorded software inventory by vendor, product and version. The user interface is in German.
+{{% license AGPL-3.0-or-later %}}
+{{% /card %}}
